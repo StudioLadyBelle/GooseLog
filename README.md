@@ -1,4 +1,8 @@
-# Goose Log 🪿💗
+<p align="center">
+  <img src="assets/icon-rund.png" width="120" alt="Goose-Log-Icon">
+</p>
+
+<h1 align="center">Goose Log 🪿💗</h1>
 
 **Ein Dankbarkeitsglas für deinen iPhone-Homescreen.**
 Schreib jeden Tag auf, wofür du dankbar bist – auf Wunsch mit Foto – und dein Glas füllt sich Herz für Herz. Jeden Monat beginnt ein neues Glas.
@@ -190,7 +194,7 @@ Tipps:
 
 Goose Log ist kostenlos. Wenn es dir Freude macht, freue ich mich über einen Stern ⭐ hier auf GitHub oder über einen Kaffee:
 
-<a href="https://buymeacoffee.com/ladybelle"><img src="https://img.buymeacoffee.com/button-api/?text=Buy me a coffee&emoji=🪿&slug=ladybelle&button_colour=FB6000&font_colour=ffffff&font_family=Comic&outline_colour=ffffff&coffee_colour=FFDD00" alt="Buy me a coffee"></a>
+<a href="https://buymeacoffee.com/ladybelle"><img src="https://img.shields.io/badge/Buy%20me%20a%20coffee-FB6000?style=for-the-badge&logo=buymeacoffee&logoColor=white" alt="Buy me a coffee"></a>
 
 ## Lizenz
 
